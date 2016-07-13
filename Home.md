@@ -9,6 +9,7 @@
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
+       
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
@@ -20,14 +21,11 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
-
+You must skate across the city and eventually the world while avoiding garbage cans and other obstacles and get as far as possible. 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
-
+Endless runner with switching backgrounds. Level design is mostly linear with higher levels.
 [Back to top ^](#)
 
 ---
@@ -35,16 +33,24 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Urban(New York)
+* Jungle Area
+* Dessert(cool)
 
 #### Controls/Input
-[describe the control scheme used in the game]
-
+* Automatic scroller
+* Tap to Jump
+* Hold to grind
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Rails
+    - Specifically for the length of the rails and where they will be placed
+  * Pits
+    - Where they will be placed and their length 
 * SKS
-  * [list SKS files you will need to create]
+  * Urban
+  * Jungle
+  * Dessert
 
 [Back to top ^](#)
 
@@ -55,21 +61,21 @@
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Wednesday-Friday
+Experiment
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Rails and Pits
 
 #### Week 3
-* [goals for the week]
-
+* Scoring and Restarting
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Animations particularly death animation, grinding, jumping and transitions.
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Main Menu and Game Over Screen.
 
 #### Week 6
 _submitting to the App Store_
