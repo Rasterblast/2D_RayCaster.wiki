@@ -67,7 +67,7 @@ Experiment
 #### Week 2
 _finishing a playable build_
 * Rails and Pits
-
+-Game Over State and Pits
 #### Week 3
 * Scoring and Restarting
 #### Week 4
